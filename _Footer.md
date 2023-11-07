@@ -1,0 +1,1 @@
+[Diagrama](https://app.diagrams.net/#G1diSfsM3XxJ2cJ7wQ3UZOinLAOwe3DjVJ)

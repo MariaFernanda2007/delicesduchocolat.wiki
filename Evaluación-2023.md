@@ -1,0 +1,2 @@
+Básicamente nuestro proyecto con el transcurso de la evolución de este mismo. hemos agregado y mejorado a partir de nuestra presentación del proyecto 
+y nuestra evaluación el día de la presentación fue el 98% de 5 estrellas y el otro 2% 4 estrellas , lo cual nos da a entender que nuestro proyecto visualmente daría buenos resultados y en gran parte seria un proyecto "fuerte". 

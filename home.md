@@ -1,4 +1,4 @@
-Welcome to the Emprendimiento-10-2023 wiki!
+Welcome to the Emprendimiento-11-2024 wiki!
 Emprendimiento
 
 ## * Integrantes:Coordinador 
@@ -6,4 +6,4 @@ Emprendimiento
  Daniel David Hernandez Barón
  Juan Felipe Quiros Baena
  Maria Fernanda Arroyave Montoya
- Maria Isabel Romero Arcila
+ 

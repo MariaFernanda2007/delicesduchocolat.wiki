@@ -1,9 +1,10 @@
 Welcome to the Emprendimiento-11-2024 wiki!
+
 Emprendimiento
 
-## * Integrantes:Coordinador 
- Samuel Pérez Mena
- Daniel David Hernandez Barón
- Juan Felipe Quiros Baena
- Maria Fernanda Arroyave Montoya
+## * Integrantes
+ * Samuel Pérez Mena: Coordinador
+*  Daniel David Hernandez Barón :Programador y Diseñador
+*  Juan Felipe Quiros Baena : Web Master
+*  Maria Fernanda Arroyave Montoya : Diseñador, Analista
  

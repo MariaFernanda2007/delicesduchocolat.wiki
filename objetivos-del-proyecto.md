@@ -2,7 +2,8 @@ Objetivos del Proyecto
 
 # Objetivos generales:
 
-Divulgar la informacion acerca de los productos de deiles du chocolat
+Lograr que de forma más saludable abunde el chocolate y satisfacer los gustos que de este se produce 
+
 
 ## objetivos especificos:
 

@@ -1,1 +1,1 @@
-'propuestas'
+Elaborar diferentes colores de chocolates,idealizando propuestas mas creativas quec llamen la atención de los clientes y/o compradores.

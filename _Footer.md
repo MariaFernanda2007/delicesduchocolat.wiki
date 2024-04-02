@@ -1,1 +1,1 @@
-[Diagrama](https://app.diagrams.net/#G1diSfsM3XxJ2cJ7wQ3UZOinLAOwe3DjVJ)
+El alcance de nuetsro proyecto es lograr la mayor interactividad en nuestro sitio web sobre nuestro proyecto, asi para que este contenga la mayor cantidad de visitas al interactuar y saber mas de nuestros productos.

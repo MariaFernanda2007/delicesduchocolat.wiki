@@ -1,6 +1,6 @@
-Que vamos a hacer
+¿Qué vamos a hacer?
 
-venta de recubiertos de chocolate
+## venta de recubiertos de chocolate
 
 *Componentes para la venta 
 barquillos con chocolate

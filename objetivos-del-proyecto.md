@@ -5,7 +5,7 @@ Objetivos del Proyecto
 Lograr que de forma más saludable abunde el chocolate y satisfacer los gustos que de este se produce 
 
 
-### Objetivos de Marketing:
+### Objetivos de especificos:
 
 * Dar a conocer la marca y sus productos al público objetivo.
 

@@ -4,9 +4,7 @@ Un problema que podría enfrentar un emprendimiento de chocolate es el siguiente
 
 # Problema
 
- Dificultad para Asegurar la Sostenibilidad Financiera en un Mercado Competitivo*
-
-A pesar de contar con un producto de alta calidad y una marca atractiva, el emprendimiento de chocolate enfrenta desafíos para mantener la sostenibilidad financiera debido a los altos costos de producción, la intensa competencia y la fluctuación en la demanda del mercado. Esto pone en riesgo su capacidad para crecer y consolidarse a largo plazo.
+En el barrio Robledo Aures de la ciudad de Medellín contamos con un chocolate de calidad y una marca atractiva, debido a la intensa competencia y fluctuación en la demanda del mercado pone en riesgo la capacidad para crecer y consolidarse a largo plazo y provocando que las personas no conozcan nuestro producto. Se creará una plataforma para que las personas tengan más conocimiento de la marca y se pueda extender su imagen, adicionalmente se realizaran videos publicitarios como forma de fomento para contrarrestar la fluctuación de mercado.
 
  Ubicación del problema: 
  Descripción:

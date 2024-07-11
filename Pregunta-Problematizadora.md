@@ -1,4 +1,4 @@
-_# Pregunta problemátizadora_ 
+# Pregunta Problematizadora 
 
 Un problema que podría enfrentar un emprendimiento de chocolate es el siguiente:
 

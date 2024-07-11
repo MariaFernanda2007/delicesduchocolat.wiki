@@ -2,7 +2,7 @@
 
 Un problema que podría enfrentar un emprendimiento de chocolate es el siguiente:
 
-# *Problema
+# Problema
 
  Dificultad para Asegurar la Sostenibilidad Financiera en un Mercado Competitivo*
 

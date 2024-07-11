@@ -2,7 +2,7 @@ Objetivos del Proyecto
 
 # Objetivos generales:
 
-Lograr que de forma más saludable abunde el chocolate y satisfacer los gustos que de este se produce 
+Crear y establecer una plataforma para Lograr veneder el chocolate y satisfacer los gustos que de este se produce. 
 1. *Desarrollar un Producto de Alta Calidad*:
    - Crear una línea de chocolates artesanales utilizando ingredientes de alta calidad y procesos de fabricación innovadores que resalten los sabores y texturas únicos.
 
